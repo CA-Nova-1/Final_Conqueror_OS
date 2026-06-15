@@ -1,0 +1,56 @@
+{
+  "id": "ca-final-air1-battlefield-timerfix-v4",
+  "name": "CA Final AIR-1 Battlefield",
+  "short_name": "CA AIR-1",
+  "description": "CA Final AIR-1 Battlefield Study OS with planner, Pomodoro, revision, tests, mistake bank and analytics.",
+  "start_url": "./index.html?timerfix=v4#time",
+  "scope": "./",
+  "display": "standalone",
+  "display_override": [
+    "standalone",
+    "minimal-ui",
+    "browser"
+  ],
+  "orientation": "any",
+  "theme_color": "#05060b",
+  "background_color": "#05060b",
+  "categories": [
+    "education",
+    "productivity"
+  ],
+  "icons": [
+    {
+      "src": "./icons/icon-192.png?v=ca-final-battlefield-timerfix-20260615-v4",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/icon-512.png?v=ca-final-battlefield-timerfix-20260615-v4",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/maskable-192.png?v=ca-final-battlefield-timerfix-20260615-v4",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "./icons/maskable-512.png?v=ca-final-battlefield-timerfix-20260615-v4",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "screenshots": [
+    {
+      "src": "./icons/icon-512.png?v=ca-final-battlefield-timerfix-20260615-v4",
+      "sizes": "512x512",
+      "type": "image/png",
+      "form_factor": "narrow",
+      "label": "CA Final AIR-1 Battlefield"
+    }
+  ]
+}
